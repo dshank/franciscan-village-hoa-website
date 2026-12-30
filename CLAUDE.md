@@ -40,7 +40,7 @@ Keep what residents use most near the top.
 - **My home:** assessment, budget, who fixes what, insurance, selling
 - **HOA:** calendar, newsletters, CC&Rs and rules, minutes, board, committees
 
-The header menus follow the same groups and order. Update them when a section moves.
+Each group is its own view, and only one shows at a time. The header links switch views. The links under each group heading list its sections; update them when a section moves. A new section goes after its group heading in `index.html`.
 
 ## Writing
 - Short, friendly and factual. Everyday words and sentence case.
@@ -56,6 +56,6 @@ The header menus follow the same groups and order. Update them when a section mo
 ## Check every change
 - No sideways scrolling at 1100, 700, 360 and 320 pixels wide.
 - Every link inside the page goes to a section that exists.
-- The header menus open and close, and their links work on a phone.
+- Each header link shows its view, and links to sections open the right view, including on a phone.
 - Links and buttons are easy to tap, about 44 pixels tall.
 - There are no page errors, and nothing loads from other websites.
