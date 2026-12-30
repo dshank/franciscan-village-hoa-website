@@ -37,7 +37,7 @@ Keep what residents use most near the top.
 
 - **Top:** welcome, announcements, Find it fast, Coming up, contact and emergency numbers
 - **Living here:** trash, pool, parking, How do I, internet, hazardous waste and donations
-- **My home:** assessment, who fixes what, insurance, selling
+- **My home:** assessment, budget, who fixes what, insurance, selling
 - **HOA:** calendar, newsletters, CC&Rs and rules, minutes, board, committees
 
 The header menus follow the same groups and order. Update them when a section moves.
