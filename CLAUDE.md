@@ -35,12 +35,12 @@ Read a document before linking to it, and check it for the items above. If in do
 ## Page order
 Keep what residents use most near the top.
 
-- **Top:** welcome, announcements, Find it fast, Coming up, contact and emergency numbers
-- **Living here:** trash, pool, parking, How do I, internet, hazardous waste and donations
-- **My home:** assessment, budget, who fixes what, insurance, selling
+- **Home:** welcome, announcements, Find it fast, Coming up, contact and emergency numbers
+- **Our complex:** How do I, trash (with hazardous waste and donations), pool, parking, internet
+- **For owners:** who fixes what, assessment, budget, insurance, selling
 - **HOA:** calendar, newsletters, CC&Rs and rules, minutes, board, committees
 
-Each group is its own view, and only one shows at a time. The header links switch views. The links under each group heading list its sections; update them when a section moves. A new section goes after its group heading in `index.html`.
+Each group is its own view, and only one shows at a time. The header links switch views. The links under each group heading list its sections; update them, and Find it fast, when a section moves. A new section goes after its group heading in `index.html`.
 
 ## Writing
 - Short, friendly and factual. Everyday words and sentence case.
